@@ -1,26 +1,35 @@
 # Sticky Buttons — Legal & Support
 
-Public pages for the **Sticky Buttons** iOS app.
+Public support and privacy pages for Sticky Buttons, a single-player puzzle game for iOS and Android developed by Viktor Östlund and Tommy Löfgren.
 
-| Page        | File           | URL |
-| ----------- | -------------- | --- |
-| Support     | `index.html`   | https://viktor-ostlund.github.io/sticky-buttons-legal/ |
-| Privacy     | `privacy.html` | https://viktor-ostlund.github.io/sticky-buttons-legal/privacy.html |
-| App-ads.txt | `app-ads.txt`  | see note below |
+| Page | File | Public URL |
+| --- | --- | --- |
+| Support | `index.html` | https://viktor-ostlund.github.io/ |
+| Privacy Policy | `privacy.html` | https://viktor-ostlund.github.io/privacy.html |
+| AdMob app-ads.txt | `app-ads.txt` | https://viktor-ostlund.github.io/app-ads.txt |
 
-Contact: [viktortheperson@gmail.com](mailto:viktortheperson@gmail.com)
+## Contact
 
-## AdMob `app-ads.txt` (important)
+- Android and general support: stickybuttons.support@gmail.com
+- iOS support: viktortheperson@gmail.com
+- Privacy enquiries: either address above.
 
-AdMob crawls **`https://viktor-ostlund.github.io/app-ads.txt`** (domain root), not the project path.
+## App Store and Google Play
 
-This repo’s `app-ads.txt` is the source of truth for the snippet, but you must also publish the same file at the GitHub Pages **user site** root:
+Use the root support page as the app website and the privacy policy URL as the privacy policy link in both stores and the app where appropriate.
 
-1. Create a public repo named `viktor-ostlund.github.io`
-2. Put `app-ads.txt` in that repo’s root (same contents as here)
-3. Enable GitHub Pages on `main` / root
-4. Confirm https://viktor-ostlund.github.io/app-ads.txt shows the one-line Google snippet
-5. In AdMob → Apps → app-ads.txt → **Check for updates**
+The policy distinguishes releases with opt-in usage analytics from earlier iOS releases. Keep it aligned with the actual behaviour of each distributed version, including advertising and privacy choices.
 
-App Store **Marketing URL** can stay  
-`https://viktor-ostlund.github.io/sticky-buttons-legal/` — AdMob strips the path and checks the hostname root.
+## AdMob app-ads.txt
+
+The existing `app-ads.txt` belongs at the root of this GitHub Pages site. AdMob discovers this file at the root of the developer website's hostname, not a project subdirectory.
+
+Do not change the existing publisher entry unless the AdMob account or authorised sellers change.
+
+After publishing, check that the public URL serves the expected file and check the app-ads.txt status in AdMob.
+
+## Maintaining the site
+
+Review changes on a branch before merging to `main`. Keep the published URLs stable, confirm the GitHub Pages deployment has completed, and test the public pages without signing in.
+
+When app data practices change, review the policy, in-app disclosures, consent controls, Apple App Privacy details and Google Play Data safety declarations together.
